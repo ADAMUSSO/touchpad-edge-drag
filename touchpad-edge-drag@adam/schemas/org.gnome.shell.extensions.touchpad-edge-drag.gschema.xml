@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.touchpad-edge-drag"
+          path="/org/gnome/shell/extensions/touchpad-edge-drag/">
+    <key name="edge-width" type="d">
+      <range min="1.0" max="10.0"/>
+      <default>3.0</default>
+      <summary>Edge band width (mm)</summary>
+      <description>How close to the touchpad edge the finger has to get, while dragging, before the pointer keeps moving on its own.</description>
+    </key>
+    <key name="min-speed" type="i">
+      <range min="20" max="3000"/>
+      <default>100</default>
+      <summary>Speed at the inner border of the band (px/s)</summary>
+    </key>
+    <key name="max-speed" type="i">
+      <range min="20" max="3000"/>
+      <default>450</default>
+      <summary>Speed with the finger right at the edge (px/s)</summary>
+    </key>
+  </schema>
+</schemalist>

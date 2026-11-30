@@ -1,0 +1,5 @@
+# Touchpad Edge Drag (touchpad-edge-drag@adam): dovolí používateľovi @USER@
+# ČÍTAŤ udalosti touchpadu (polohu prstov), aby rozšírenie vedelo, kedy prst
+# došiel na okraj. Len čítanie a len touchpad – klávesnica a ostatné vstupy
+# ostávajú zamknuté, zapisovať (podvrhnúť dotyk) sa do touchpadu nedá.
+ACTION=="add|change", SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_TOUCHPAD}=="1", RUN+="/usr/bin/setfacl -m u:@USER@:r $devnode"
