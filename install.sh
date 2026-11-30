@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
-UUID=touchpad-edge-drag@adam
+UUID=touchpad-edge-drag
 LINK="$HOME/.local/share/gnome-shell/extensions/$UUID"
 RULE=/etc/udev/rules.d/70-touchpad-edge-drag.rules
 

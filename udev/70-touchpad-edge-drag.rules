@@ -1,4 +1,4 @@
-# Touchpad Edge Drag (touchpad-edge-drag@adam): dovolí používateľovi @USER@
+# Touchpad Edge Drag (touchpad-edge-drag): dovolí používateľovi @USER@
 # ČÍTAŤ udalosti touchpadu (polohu prstov), aby rozšírenie vedelo, kedy prst
 # došiel na okraj. Len čítanie a len touchpad – klávesnica a ostatné vstupy
 # ostávajú zamknuté, zapisovať (podvrhnúť dotyk) sa do touchpadu nedá.

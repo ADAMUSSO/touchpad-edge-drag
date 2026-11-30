@@ -1,5 +1,5 @@
 {
-  "uuid": "touchpad-edge-drag@adam",
+  "uuid": "touchpad-edge-drag",
   "name": "Touchpad Edge Drag",
   "description": "Keeps a drag going when your finger reaches the edge of the touchpad, like Windows Precision Touchpads do: while a button is held (tap-and-drag or click-and-drag), touching the edge keeps the pointer moving in that direction. The deeper into the edge, the faster. Edge width and speed are adjustable in the preferences. Needs read access to the touchpad (see install.sh).",
   "shell-version": [
